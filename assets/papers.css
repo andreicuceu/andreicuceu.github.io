@@ -1,0 +1,29 @@
+.ac-content h1,.ac-content h2{font-family:"Calibri Light",Calibri,sans-serif}.ac-content h1{color:purple}.ac-content h2{font-size:1.42em;line-height:1.25;margin:1.4em 0 .35em}.ac-content p{margin:.65em 0 1.1em}.paper-panel{border-top:1px solid #ddd;margin-top:1.4rem}.paper-panel h2{margin-top:1rem}.paper-panel .byline{font-size:.94em;color:#53505a;margin:.35em 0 .9em}.paper-panel figure{margin:1.3em 0}.paper-panel figure img{display:block;max-width:100%;width:26rem;height:auto;margin:0 auto}.paper-panel figure a{border:0}.paper-panel figcaption{font-size:.89em;line-height:1.5;color:#514d53;margin:1rem 0;text-align:left}
+
+/* Keep axis labels legible at the reading width appropriate to each plot. */
+#desi-dr2 figure img {
+  width: 100%;
+}
+
+#gerardi-compression figure img {
+  width: 30rem;
+}
+
+#paper-1811-02578 figure img,
+#paper-2505-08789 figure img {
+  width: auto;
+  max-height: 29rem;
+  object-fit: contain;
+}
+
+#paper-2404-03004 figure img,
+#paper-2308-10950 figure img {
+  width: 34rem;
+}
+
+#paper-2404-03002 figure img,
+#paper-1906-11628 figure img,
+#paper-2509-14322 figure img,
+#paper-2209-11263 figure img {
+  width: 39rem;
+}

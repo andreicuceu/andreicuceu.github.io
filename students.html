@@ -1,0 +1,13 @@
+---
+layout: page
+permalink: /students.html
+title: Student-led research
+---
+<link rel="stylesheet" href="assets/papers.css">
+<div class="ac-content">
+<p>These papers were led by students I co-mentored.</p>
+{% assign collection_papers = site.data.papers | where: 'collection', 'students' %}
+{% for paper in collection_papers %}
+  {% include paper-panel.html %}
+{% endfor %}
+</div>

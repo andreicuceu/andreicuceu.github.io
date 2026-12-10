@@ -1,0 +1,11 @@
+<section class="paper-panel" id="{{ paper.id }}">
+  <h2><a href="{{ paper.url }}">{{ paper.title }}</a></h2>
+  <p class="byline"><strong>{{ paper.by }}</strong></p>
+  <p>{{ paper.summary }}</p>
+  {% if paper.image %}
+  <figure>
+    <a href="assets/{{ paper.image }}" aria-label="Open full-resolution figure"><img src="assets/{{ paper.image }}" alt="{{ paper.alt }}"></a>
+    <figcaption>{{ paper.caption }} <a href="{{ paper.figurl }}">{{ paper.credit }}</a>.</figcaption>
+  </figure>
+  {% endif %}
+</section>

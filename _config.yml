@@ -17,19 +17,23 @@ title: Andrei Cuceu
 email: acuceu@lbl.gov
 description: "NASA Einstein Fellow
   <br>
-  Lawrence Berkeley National Laboratory"
+  Berkeley Lab"
 
 logo: /assets/AndreiCuceu.jpg
 
 menu:
   - title: About
     url: /#about
-  - title: Research Interests
+  - title: Research interests
     url: /#research
   - title: Education
     url: /#education
-  - title: Selected Publications
-    url: /#publications
+  - title: Selected publications
+    url: /publications.html
+  - title: Student-led research
+    url: /students.html
+  - title: Academic profile
+    url: /profile.html
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://andreicuceu.github.io" # the base hostname & protocol for your site, e.g. http://example.com

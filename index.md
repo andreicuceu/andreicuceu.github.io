@@ -1,52 +1,26 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 layout: page
-# usemathjax: true
 ---
+<link rel="stylesheet" href="assets/papers.css">
+<div class="ac-content">
+<h1 id="about">About me</h1>
+<p>Hi, I’m Andrei, a cosmologist and research fellow at Lawrence Berkeley National Laboratory. My research focuses on using the Lyman-α (Lyα) forest to study the expansion of the Universe and the properties of its constituents. The Lyman-α forest probes the large-scale structure of the Universe through the distribution of neutral hydrogen. I am part of the Dark Energy Spectroscopic Instrument (DESI) Collaboration, where I co-chaired the Lyα Forest Working Group from 2023 to 2026. I have also led several major analyses, including the <a href="publications.html#paper-2503-14739">Baryon Acoustic Oscillations (BAO)</a> and <a href="publications.html#desi-dr2">full-shape</a> analyses using the second DESI data release (DR2). Together, these analyses give us a view of cosmic expansion when the Universe was about a fifth of its present age and help us distinguish a cosmological constant from dark energy that evolves over time.</p>
 
-
-Hi, I'm Andrei, a postdoc working in observational cosmology at the Lawrence Berkeley National Laboratory.
-
-<h1 style="font-family:'Calibri Light';color: purple" id="about">About me </h1>
-
-My research focuses on using the Lyman-$$\alpha$$ forest to study the expansion of the Universe, and the properties of its constituents. The Lyman-$$\alpha$$ forest probes the large-scale structure of the Universe through the distribution of neutral hydrogen. I'm a member of the Dark Energy Spectroscopic Instrument (DESI) collaboration, which is currently performing a five year spectroscopic survey of large-scale structure. It will measure the distance (redshift) to about 40 million objects, which is about 10 times more compared to previous surveys. DESI uses a few different tracers of large-scale structure, with the Lyman-$$\alpha$$ forest probing the most distant parts of the Universe, at a time when the dark energy fraction was very small, and the Universe was still matter dominated.
-
-Highlights of my past work include the tightest Hubble constant measurement from large-scale structure at high redshift ($$z>1$$; [Cuceu et al. 2022](https://arxiv.org/abs/2209.13942)), the first approximation-independent upper limit from cosmology on the mass of the lightest neutrino ([Loureiro, Cuceu, et al. 2019](https://doi.org/10.1103/PhysRevLett.123.081301)), and the first study on how to use the three-dimensional distribution of the Lyman-$$\alpha$$ forest to measure the growth rate of cosmic structure ([Cuceu et al. 2021](https://doi.org/10.1093/mnras/stab1999)).
-
-I currently work on using Lyman-$$\alpha$$ forest data from DESI to measure Baryon Acoustic Oscillations, the Alcock-Paczynski effect and the growth rate of cosmic structure. These measurements will result in new state-of-the-art constraints on the expansion history of the high redshift Universe.
-
-<h1 style="font-family:'Calibri Light';color: purple" id="research">Main research interests </h1>
-
-* **Lyman-$$\alpha$$ forest**
-* **Large-scale structure of the Universe**
-* **Nature of dark energy, and gravity on large scales**
-* **Statistical methods, data analysis, inference, Bayesian techniques**
-
+<h1 id="research">Research interests</h1>
+<h2>Measuring cosmic expansion</h2>
+<p>Sound waves in the early Universe left a characteristic scale in the clustering of matter, known as the baryon acoustic oscillation (BAO) scale. Measuring the apparent size of this standard ruler along and across the line of sight in the Lyα forest tells us how fast the Universe was expanding and how far away the absorbing gas is. The full-shape analysis uses the clustering pattern over a wider range of separations. If we assume the wrong expansion history when converting angles and redshifts to distances, the pattern appears stretched along one direction relative to the other. This is the Alcock–Paczyński (AP) effect. I used it to <a href="publications.html#paper-2209-13942">measure cosmic expansion at redshift 2.3 with eBOSS</a>. In the <a href="publications.html#desi-dr2">DESI DR2 full-shape analysis</a>, we measured the AP effect twice as precisely as with BAO alone, giving us a sharper test of how dark energy evolves.</p>
+<h2>Mapping galaxies and gas together</h2>
+<p>Galaxies trace the cosmic web in two ways. Their positions tell us where galaxies cluster. Their spectra also reveal the Lyα forest, tracing intervening gas along the line of sight to each galaxy, just as quasar spectra do. For DESI Run-2 and future surveys such as Spec-S5, I’m developing a consistent framework for combining galaxy clustering, forest clustering, and the galaxy–forest cross-correlation, which measures how absorption varies with separation from a galaxy. Together, these measurements probe both cosmic expansion and the growth of structure. Measuring both in the same volume lets us test whether gravity grew the cosmic web at the rate predicted by general relativity for the expansion history we observe.</p>
+<h2>Astrophysics at high redshift</h2>
+<p>High-redshift surveys let us study how galaxies, quasars, and intergalactic gas shaped one another near the peak of cosmic star formation. I also work on modeling the astrophysics that shapes the Lyα forest and its cross-correlations with galaxies and quasars. One topic I am currently working on is measuring large-scale fluctuations in the ultraviolet background (UVB). Where the UVB is stronger, more hydrogen is ionized and Lyα absorption is weaker at a given gas density. UVB fluctuations leave an imprint on the Lyα forest auto-correlation and its cross-correlations with galaxies and quasars. Together, these measurements can tell us how much ionizing light each population contributes and how far it travels.</p>
 <h1 style="font-family:'Calibri Light';color: purple" id="education">Education </h1>
-
 <h2 style="font-family:'Calibri Light';color: black;font-weight: bold;margin: 0">PhD in Astrophysics: University College London (2018-2022) </h2>
-Doctoral thesis: [Precision cosmology from the clustering of large-scale structures](https://discovery.ucl.ac.uk/id/eprint/10146658/), UCL (Apr 2022)<br>
-Advisors: Andreu Font-Ribera, Benjamin Joachimi<br>
+<p class="education-details">Doctoral thesis: <a href="https://discovery.ucl.ac.uk/id/eprint/10146658/">Precision cosmology from the clustering of large-scale structures</a>, UCL (Apr 2022)<br>
+Advisors: Andreu Font-Ribera, Benjamin Joachimi<br></p>
 <h2 style="font-family:'Calibri Light';color: black;font-weight: bold;margin: 0">MSci in Astrophysics: University College London (2014-2018) </h2>
-First Class Honours (Integrated Bachelor's and Master's)<br>
-Master thesis title: Reversing gravitational collapse<br>
-Advisor: Andrew Pontzen
-
-<h1 style="font-family:'Calibri Light';color: purple" id="publications">Selected Publications </h1>
-
-* **A. Cuceu**, A. Font-Ribera, S. Nadathur, et al., arXiv e-prints: [2209.13942](https://arxiv.org/abs/2209.13942) (Sept. 2022).
-
-* **A. Cuceu**, A. Font-Ribera, P. Martini, et al., arXiv e-prints: [2209.12931](https://arxiv.org/abs/2209.12931) (Sept. 2022).
-
-* F. Gerardi, **A. Cuceu**, A. Font-Ribera, et al., arXiv e-prints: [2209.11263](https://arxiv.org/abs/2209.11263) (Sept. 2022).
-
-* **A. Cuceu**, A. Font-Ribera, B. Joachimi, S. Nadathur, [Mon. Not. Roy. Astron. Soc. 506, 5439–5450](https://doi.org/10.1093/mnras/stab1999), arXiv: [2103.14075](https://arxiv.org/abs/2103.14075) (Oct. 2021)
-
-* **A. Cuceu**, A. Font-Ribera, B. Joachimi, [JCAP 2020, 035](https://doi.org/10.1088/1475-7516/2020/07/035), arXiv: [2004.02761](https://arxiv.org/abs/2004.02761) (July 2020)
-
-* **A. Cuceu**, J. Farr, P. Lemos, A. Font-Ribera, [JCAP 2019, 044](https://doi.org/10.1088/1475-7516/2019/10/044), arXiv: [1906.11628](https://arxiv.org/abs/1906.11628) (Oct. 2019).
-
-* A. Loureiro, **A. Cuceu**, et al., [Phys. Rev. Letters. 123, 081301](https://doi.org/10.1103/PhysRevLett.123.081301), arXiv: [1811.02578](https://arxiv.org/abs/1811.02578) (Aug. 2019).
-
-See [Nasa ADS](https://ui.adsabs.harvard.edu/search/q=author%3A"Cuceu%2C%20Andrei"&sort=date%20desc%2C%20bibcode%20desc&p_=0) for all publications.
+<p class="education-details">First Class Honours (Integrated Bachelor’s and Master’s)<br>
+Master’s thesis title: Reversing gravitational collapse<br>
+Advisor: Andrew Pontzen</p>
+<h1 id="publications">Publications</h1>
+<p><a href="publications.html">Selected publications</a> · <a href="students.html">Student-led research</a> · <a href="profile.html">Academic profile</a></p>
+</div>

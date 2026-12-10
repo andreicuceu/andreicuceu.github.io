@@ -1,0 +1,13 @@
+---
+layout: page
+permalink: /publications.html
+title: Selected publications
+---
+<link rel="stylesheet" href="assets/papers.css">
+<div class="ac-content">
+<p>My full publication record is available on <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-2169-0595">NASA ADS</a> and <a href="https://inspirehep.net/authors/1709633">INSPIRE</a>.</p>
+{% assign collection_papers = site.data.papers | where: 'collection', 'publications' %}
+{% for paper in collection_papers %}
+  {% include paper-panel.html %}
+{% endfor %}
+</div>
